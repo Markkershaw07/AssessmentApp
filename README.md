@@ -378,6 +378,39 @@ Default admin account (set up in Supabase):
 - Timer auto-submits when expired
 - Trainers can manage sitting lifecycle (Start, Extend, Lock, End)
 
+## Documentation
+
+For detailed setup guides, implementation notes, and troubleshooting:
+
+### Docs Map
+
+| Category | Document | Description |
+|----------|----------|-------------|
+| **Setup** | [Block 5 Setup](docs/setup/BLOCK5_SETUP.md) | Questions, Timer, Scoring & Session Controls |
+| **Setup** | [Stripe Integration](docs/setup/STRIPE_SETUP_GUIDE.md) | Payment and subscription configuration |
+| **Implementation** | [Trainer Console](docs/implementation/TRAINER_CONSOLE_IMPLEMENTATION.md) | Technical details of trainer features |
+| **Database** | [Migration Instructions](docs/MIGRATION_INSTRUCTIONS.md) | Database migration guide |
+| **Reports** | [Launch Readiness](docs/reports/LAUNCH_READY_REPORT.md) | Pre-launch checklist |
+| **Reports** | [Audit Report](docs/reports/AUDIT_REPORT.md) | Security and code quality audit |
+| **Troubleshooting** | [Onboarding Issues](docs/troubleshooting/TROUBLESHOOTING_ONBOARDING.md) | Common onboarding fixes |
+| **Reference** | [Quick Reference](docs/QUICK-REFERENCE.md) | Common commands and workflows |
+| **QA** | [QA Progress](docs/QA-PROGRESS-REPORT.md) | Testing and QA status |
+| **QA** | [Polish Summary](docs/POLISH-SUMMARY.md) | UI/UX refinements |
+
+### Quick Commands
+
+```bash
+# Development
+npm run dev          # Start development server
+npm run build        # Production build
+npm run typecheck    # TypeScript validation
+npm run lint         # ESLint validation
+npm run format       # Format code with Prettier
+
+# Testing
+npm run smoke        # Smoke test critical routes
+```
+
 ---
 
 Built with Next.js 14 and Supabase
